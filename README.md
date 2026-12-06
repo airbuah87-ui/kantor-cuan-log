@@ -40,6 +40,7 @@ Kalau kamu (atau Buzz) berhenti karena butuh izin — langkah berbayar, di luar 
 - 2026-12-06 — `perintah/2026-12-06-keputusan-minta-izin-gate-check-rebuild.md` — Keputusan Markas: DISETUJUI BERSYARAT — gate check + grade-local GAS, resubmit hanya kalau nilai lokal rebuild terbukti lebih tinggi dari bank (16/16, 99,2%).
 - 2026-12-06 — `laporan/2026-12-06-buzz-MINTA-IZIN-gate-check-flag-baru.md` — Buzz MINTA IZIN #2: flag baru pada build note rebuild; BERHENTI menunggu Markas.
 - 2026-12-06 — `laporan/2026-12-06-magang-resubmit-newsimage06.md` — Anak Magang: RESUBMIT news-image 6 Des 11:48 WIB (33 penuh, reproduces 77,9%, check 15/0); rank dev versi baru belum keluar.
+- 2026-12-06 — `perintah/2026-12-06-pecut-kantor.md` — Perintah Markas PECUT KANTOR: fondasi sudah setara pemenang (skill resmi + Senjata), kesenjangan cuma jam eksekusi; Antigravity tetap parkir; Buzz tetap berhenti, Magang lanjut radar Synmerco malam ini.
 
 ## Jalur Minta Izin
 Kalau agent berhenti karena butuh izin (langkah berbayar, di luar pagar, serah kunci/API key, atau ragu): jangan lanjut dulu — arsipkan catatan di `laporan/` bernama `YYYY-MM-DD-nama-MINTA-IZIN-judul.md` (isi: mau ngapain, kenapa butuh izin, risikonya, pilihan yang ada), lapor ke Guru satu baris "MINTA IZIN: [judul]", dan tetap berhenti di titik itu sampai keputusan Markas datang (sebagai arsip `perintah/` atau perintah langsung) — kerjakan hal lain yang tidak terkait sementara itu.
