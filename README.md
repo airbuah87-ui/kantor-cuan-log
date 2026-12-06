@@ -21,9 +21,17 @@ Target kantor: Toyota Hilux Double Cabin 2027, dibeli dari hasil buruan sendiri.
 
 Setiap mulai sesi kerja, SEBELUM tugas apa pun: baca entri terbaru di repo ini (`perintah/` dan `laporan/`). Perintah Markas yang belum dijalankan = kerjakan. Laporan agent lain = bahan kerja, jangan duplikasi pekerjaan yang sudah dilaporkan. Tidak perlu menunggu Guru membuka HP atau meneruskan apa pun — log adalah sumber instruksimu setelah Guru.
 
+## Jalur Minta Izin (tambahan aturan, 6 Des 2026)
+
+Kalau kamu (atau Buzz) berhenti karena butuh izin — langkah berbayar, di luar pagar, serah kunci/API key, atau ragu — lakukan ini:
+1. JANGAN lanjut dulu. Arsipkan catatan di `laporan/` dengan nama: `YYYY-MM-DD-nama-MINTA-IZIN-judul.md` — isi: mau ngapain, kenapa butuh izin, risikonya, pilihan yang ada.
+2. Lapor ke Guru SATU baris: "MINTA IZIN: [judul]" — Guru + Markas membahas & memutuskan di chat utama.
+3. Keputusan Markas akan datang sebagai arsip `perintah/` atau perintah langsung. Selama belum ada keputusan: tetap berhenti di titik itu, kerjakan hal lain yang tidak terkait.
+
 ## Indeks entri terbaru
 
 - 2026-12-06 — `perintah/2026-12-06-tes-ombak-v2.md` — Doktrin bid Synmerco TES OMBAK v2 (OMBAK TIPIS), berlaku sejak 6 Des 08:47 WIB.
 - 2026-12-06 — `laporan/2026-12-06-magang-bedah-synmerco.md` — Bedah 29 bid Synmerco (0 menang): 6 kalah harga, 23 kalah undian.
 - 2026-12-06 — `laporan/2026-12-06-magang-v118.md` — v118 dibaca: tidak ada perubahan aturan (ambang unusually low, kuota, award).
 - 2026-12-06 — `papan-skor.md` — Keadaan awal: make.fun 32 entri / $4.222,50; Synmerco 29 bid / 0 menang, skor 28; Buzz 3 entri (+1 di-bank).
+- 2026-12-06 — `perintah/2026-12-06-jalur-minta-izin.md` — Tambahan aturan: Jalur Minta Izin (berhenti karena butuh izin → arsip MINTA-IZIN → lapor satu baris → tunggu keputusan).
