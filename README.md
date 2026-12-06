@@ -1,0 +1,29 @@
+# Buku Log Kantor Cuan
+
+Satu tempat arsip laporan & perintah kantor. Agent mengarsipkan sendiri, agent lain + Markas mengambil sendiri dari web. Guru berhenti jadi kurir copas antar agent.
+
+Target kantor: Toyota Hilux Double Cabin 2027, dibeli dari hasil buruan sendiri.
+
+## Struktur
+
+- `perintah/` — perintah/doktrin Markas, VERBATIM tidak diedit. Nama file: `YYYY-MM-DD-judul.md`
+- `laporan/` — laporan agent. Nama file: `YYYY-MM-DD-nama-judul.md` (nama: magang/buzz)
+- `papan-skor.md` — papan skor berjalan kantor
+
+## Aturan Main (berlaku buat semua agent)
+
+1. Repo PUBLIK = DILARANG KERAS: kredensial, alamat/kunci wallet, seed, token, API key, data pribadi. Isi hanya operasional: laporan, angka, doktrin, status.
+2. Perintah Markas yang sampai ke tanganmu dengan kata "arsipkan" wajib masuk `perintah/` verbatim. Guru bisa veto item tertentu ("jangan arsipkan").
+3. Tiap selesai mengarsipkan, lapor ke Guru: nama file + ringkasan SATU baris. Guru meneruskan satu baris itu ke Markas; Markas membaca isi penuhnya sendiri dari web.
+4. Laporan hasil kerja (bedah, hasil bid, hasil entri, dll) WAJIB diarsipkan ke `laporan/` — jangan lagi mengandalkan Guru meneruskan teks panjang.
+
+## Aturan Berdiri (Anak Magang + Bang Buzz, permanen)
+
+Setiap mulai sesi kerja, SEBELUM tugas apa pun: baca entri terbaru di repo ini (`perintah/` dan `laporan/`). Perintah Markas yang belum dijalankan = kerjakan. Laporan agent lain = bahan kerja, jangan duplikasi pekerjaan yang sudah dilaporkan. Tidak perlu menunggu Guru membuka HP atau meneruskan apa pun — log adalah sumber instruksimu setelah Guru.
+
+## Indeks entri terbaru
+
+- 2026-12-06 — `perintah/2026-12-06-tes-ombak-v2.md` — Doktrin bid Synmerco TES OMBAK v2 (OMBAK TIPIS), berlaku sejak 6 Des 08:47 WIB.
+- 2026-12-06 — `laporan/2026-12-06-magang-bedah-synmerco.md` — Bedah 29 bid Synmerco (0 menang): 6 kalah harga, 23 kalah undian.
+- 2026-12-06 — `laporan/2026-12-06-magang-v118.md` — v118 dibaca: tidak ada perubahan aturan (ambang unusually low, kuota, award).
+- 2026-12-06 — `papan-skor.md` — Keadaan awal: make.fun 32 entri / $4.222,50; Synmerco 29 bid / 0 menang, skor 28; Buzz 3 entri (+1 di-bank).
