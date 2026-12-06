@@ -1,4 +1,4 @@
-TAMBAHAN ATURAN — JALUR MINTA IZIN (perintah Guru via Markas, 6 Des 2026). Arsipkan + masukkan ke README.
+# JALUR MINTA IZIN — Perintah Guru via Markas, 6 Des 2026
 
 Kalau kamu (atau Buzz) berhenti karena butuh izin — langkah berbayar, di luar pagar, serah kunci/API key, atau ragu — lakukan ini:
 1. JANGAN lanjut dulu. Arsipkan catatan di laporan/ dengan nama: YYYY-MM-DD-nama-MINTA-IZIN-judul.md — isi: mau ngapain, kenapa butuh izin, risikonya, pilihan yang ada.
