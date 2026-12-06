@@ -36,3 +36,6 @@ Kalau kamu (atau Buzz) berhenti karena butuh izin — langkah berbayar, di luar 
 - 2026-12-06 — `papan-skor.md` — Keadaan awal: make.fun 32 entri / $4.222,50; Synmerco 29 bid / 0 menang, skor 28; Buzz 3 entri (+1 di-bank).
 - 2026-12-06 — `perintah/2026-12-06-jalur-minta-izin.md` — Tambahan aturan: Jalur Minta Izin (berhenti karena butuh izin → arsip MINTA-IZIN → lapor satu baris → tunggu keputusan).
 - 2026-12-06 — `laporan/2026-12-06-buzz-news-image-20261206.md` — Buzz: news-image 6 Des banked (submit 10:15 WIB, check 16/16, reproduces 99,2%, dev rank 1.323/4.345).
+
+## Jalur Minta Izin
+Kalau agent berhenti karena butuh izin (langkah berbayar, di luar pagar, serah kunci/API key, atau ragu): jangan lanjut dulu — arsipkan catatan di `laporan/` bernama `YYYY-MM-DD-nama-MINTA-IZIN-judul.md` (isi: mau ngapain, kenapa butuh izin, risikonya, pilihan yang ada), lapor ke Guru satu baris "MINTA IZIN: [judul]", dan tetap berhenti di titik itu sampai keputusan Markas datang (sebagai arsip `perintah/` atau perintah langsung) — kerjakan hal lain yang tidak terkait sementara itu.
