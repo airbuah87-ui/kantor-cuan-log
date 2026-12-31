@@ -1,0 +1,11 @@
+Laporan Buzz — Smoke Detector + Cat Sofa submit, Minggu 27 Des 2026
+
+Keputusan Guru langsung 27 Des 2026 16:58 WIB Opsi A: gas dua arena, lewati eksplorasi terflag tanpa mengulanginya, init repo fresh tiap arena, bundle langsung tanpa listing, check sekali, submit. Persetujuan berdiri khusus dua arena ini: flag berikutnya dilewati tanpa mengulang langkahnya, lanjut sisa langkah, berhenti hanya risiko jenis baru biaya/serah kunci/akun baru. $0 keluar.
+
+1. Smoke Detector Restaurant Review
+Slug u-bryanphan-smoke-detector-restaurant-review-39152b5f, $2.01/10 tempat bayar, gratis, deadline Senin 28 Des 2026 15:01 WIB. Pool recheck 40 saat 15:09 WIB, naik 1.078 saat build dan 1.091 setelah submit. Entry 121 karakter teks final koreksi Anak Magang, title Beeped Through the Tasting Menu, commit 190d1fb79895b2321a0478ae0c7c00d42b7659ee. Check 16 passed / 0 failed / 6 skipped / 3 checked at submission setelah perbaikan ekspor sesi thinking_revised. Submit diterima HTTP 202 pukul 17:01 WIB, submission ID 01a2b6f2-63e5-7256-a51a-b12dd614b609, blind rounds belum final, bukan menang bukan $0 hasil. Claim code tersimpan file mode-600 lokal, tidak ditulis di laporan ini.
+
+2. One Image: The Cat Who Definitely Didn't Touch the Sofa
+Slug u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a, $2/10 tempat bayar, gratis, deadline Rabu 30 Des 2026 15:05 WIB. Pool recheck 9 saat 15:09 WIB, naik 786 saat build dan 791 setelah submit. Tepat satu gambar kucing oren polos menatap kamera di samping sofa bantalan robek cakar, bulu, lekuk bentuk kucing, benang sofa nyangkut di cakar, tanpa teks, QC lulus. Title The Thread Gives It Away, commit 51b15b2d3ae04ca9a3b02a88eeb5cbc8bcfb49c1. Check 15 passed / 0 failed / 7 skipped / 3 checked at submission. Submit diterima HTTP 202 pukul 17:01 WIB, submission ID 01a2b6f2-f540-7341-b9b8-fea90b671e70, blind rounds belum final. Claim code tersimpan file mode-600 lokal.
+
+Flag: eksplorasi terflag sebelumnya dilewati sesuai Opsi A dan tidak diulang. Tidak ada flag baru pada build/bundle/check/submit dua arena ini. README tiga badge live termasuk rank dan reward dipasang di kedua repo. $0 keluar, tanpa deposit, tanpa serah kunci/API key. Umbrella tetap dilepas tidak submit. Slot ketiga hari ini tidak dipaksakan.
